@@ -136,4 +136,4 @@ entries:
   - schema: olm.bundle          # 2.0.0
     image: registry.redhat.io/network-observability/network-observability-operator-bundle@sha256:2fb847179f4233f43e9e991b5be44163599f60c9e219eacb85b253a2896bc90d
   - schema: olm.bundle          # 2.0.1
-    image: quay.io/redhat-user-workloads/ocp-network-observab-tenant/network-observability-operator-bundle-zstream@sha256:d04a7ff16af2fb158914c5e0fa1fcde5c037251fbbee430a25f14cc3b1963a2a
+    image: registry.redhat.io/network-observability/network-observability-operator-bundle@sha256:d04a7ff16af2fb158914c5e0fa1fcde5c037251fbbee430a25f14cc3b1963a2a
