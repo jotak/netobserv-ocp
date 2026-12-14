@@ -174,8 +174,8 @@ For the record, commit the created Release in this repo after it's successful.
 ## After release
 
 After a release, the following steps should be done:
-1. [**y-stream release**] prepare the next release branch: see [sync-scripts#create-new-release-branch](https://github.com/netobserv/sync-scripts#create-new-release-branch).
-2. [**any release**] bump the next z-stream version: see [sync-scripts#bump-next-z-stream](https://github.com/netobserv/sync-scripts#bump-next-z-stream).
+1. [**y-stream release**] prepare the next release branch: see [sync-scripts#create-new-release-branch](../scripts/sync-ds/README.md#create-new-release-branch).
+2. [**any release**] bump the next z-stream version: see [sync-scripts#bump-next-z-stream](../scripts/sync-ds/README.md#bump-next-z-stream).
 3. [**y-stream release**] update the konflux components for these branches (see section "Redirecting branches" below - you must be connected to the konflux CI cluster)
 4. [**any release**] wait for the nudging PRs generated after those changes to appear and be merged automatically
 5. [**any release**] bump ystream and zstream in the [catalogs](https://github.com/openshift-eng/netobserv-ocp/tree/main/catalogs) with `make prepare-next`. Then, only after step 4 is complete AND the bundle on-push jobs succeeded, regenerate all catalogs with `make generate`.
